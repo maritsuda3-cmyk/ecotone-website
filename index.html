@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECOTONE — ウェルビーイングな未来へ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">ECOTONE</a>
+      <ul class="nav__links">
+        <li><a href="#about">わたしたちについて</a></li>
+        <li><a href="#business">ビジネス概要</a></li>
+        <li><a href="#news">お知らせ</a></li>
+        <li><a href="#company">会社概要</a></li>
+        <li><a href="#member">メンバー</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">わたしたちについて</a></li>
+      <li><a href="#business" class="mobile-link">ビジネス概要</a></li>
+      <li><a href="#news" class="mobile-link">お知らせ</a></li>
+      <li><a href="#company" class="mobile-link">会社概要</a></li>
+      <li><a href="#member" class="mobile-link">メンバー</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <canvas class="hero__canvas" id="heroCanvas"></canvas>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Wellbeing for the Future</p>
+      <h1 class="hero__title">
+        境界に<br />
+        <span class="hero__title--accent">可能性</span>が宿る
+      </h1>
+      <p class="hero__sub">
+        異なるものが交わる場所、エコトーン。<br />
+        そこに生まれる豊かさで、人々のウェルビーイングを創る。
+      </p>
+      <a href="#about" class="btn btn--primary">私たちのビジョン</a>
+    </div>
+    <div class="hero__scroll">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__label">About</div>
+      <h2 class="section__title">わたしたちについて</h2>
+      <p class="about__lead">
+        「エコトーン（Ecotone）」とは、生態学で異なる生態系が交わる移行帯のことです。<br />
+        そこには、両方の生態系から多様な生物が集まり、境界でしか生まれない豊かさが存在します。
+      </p>
+      <div class="about__grid">
+        <div class="about__card">
+          <div class="about__card-icon">◎</div>
+          <h3>Purpose</h3>
+          <p>ウェルビーイングな未来を創造し、一人ひとりの人生を豊かにする</p>
+        </div>
+        <div class="about__card">
+          <div class="about__card-icon">◈</div>
+          <h3>Vision</h3>
+          <p>異なる価値観・文化・知識が出会い、融合する場を社会に実装する</p>
+        </div>
+        <div class="about__card">
+          <div class="about__card-icon">◆</div>
+          <h3>Value</h3>
+          <p>境界の豊かさ / 多様性の尊重 / 誠実さと透明性</p>
+        </div>
+        <div class="about__card">
+          <div class="about__card-icon">◇</div>
+          <h3>Credo</h3>
+          <p>既存の枠を超え、挑戦し続ける。境界を居場所にする人を増やす</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business -->
+  <section class="section business" id="business">
+    <div class="container">
+      <div class="section__label">Business</div>
+      <h2 class="section__title">ビジネス概要</h2>
+      <div class="business__layout">
+        <div class="business__text">
+          <p class="business__lead">
+            ウェルビーイングを軸に、メディア・コミュニティ・コンサルティングの領域で
+            新しい価値を提供しています。
+          </p>
+          <div class="business__items">
+            <div class="business__item">
+              <span class="business__num">01</span>
+              <div>
+                <h3>Wellulu</h3>
+                <p>ウェルビーイングに特化したメディアプラットフォーム。専門家・研究者と連携し、科学的知見を届ける。</p>
+              </div>
+            </div>
+            <div class="business__item">
+              <span class="business__num">02</span>
+              <div>
+                <h3>Community</h3>
+                <p>多様な背景を持つ人々が集うコミュニティ設計。境界に集まる豊かさを体験できる場を提供。</p>
+              </div>
+            </div>
+            <div class="business__item">
+              <span class="business__num">03</span>
+              <div>
+                <h3>Consulting</h3>
+                <p>企業・自治体のウェルビーイング戦略を支援。組織と個人の幸福度向上をデータドリブンで実現。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="business__visual">
+          <div class="business__circle business__circle--1"></div>
+          <div class="business__circle business__circle--2"></div>
+          <div class="business__circle business__circle--3"></div>
+          <span class="business__circle-label">WELLBEING</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="section__label">News</div>
+      <h2 class="section__title">お知らせ</h2>
+      <div class="news__list">
+        <article class="news__item">
+          <time class="news__date">2024.03.15</time>
+          <span class="news__tag">プレスリリース</span>
+          <h3 class="news__title-text">シリーズAラウンドにて資金調達を完了しました</h3>
+        </article>
+        <article class="news__item">
+          <time class="news__date">2024.02.01</time>
+          <span class="news__tag">メディア</span>
+          <h3 class="news__title-text">Wellulu、月間100万PVを突破</h3>
+        </article>
+        <article class="news__item">
+          <time class="news__date">2024.01.10</time>
+          <span class="news__tag">パートナーシップ</span>
+          <h3 class="news__title-text">大手企業との業務提携契約を締結</h3>
+        </article>
+        <article class="news__item">
+          <time class="news__date">2023.12.01</time>
+          <span class="news__tag">イベント</span>
+          <h3 class="news__title-text">ウェルビーイングサミット2023を開催しました</h3>
+        </article>
+      </div>
+      <a href="#" class="btn btn--outline">すべてのお知らせ</a>
+    </div>
+  </section>
+
+  <!-- Company -->
+  <section class="section company" id="company">
+    <div class="container">
+      <div class="section__label">Company</div>
+      <h2 class="section__title">会社概要</h2>
+      <div class="company__table">
+        <div class="company__row">
+          <dt>社名</dt>
+          <dd>株式会社エコトーン</dd>
+        </div>
+        <div class="company__row">
+          <dt>英語表記</dt>
+          <dd>ECOTONE Inc.</dd>
+        </div>
+        <div class="company__row">
+          <dt>設立</dt>
+          <dd>2021年</dd>
+        </div>
+        <div class="company__row">
+          <dt>所在地</dt>
+          <dd>東京都</dd>
+        </div>
+        <div class="company__row">
+          <dt>代表取締役</dt>
+          <dd>代表者名</dd>
+        </div>
+        <div class="company__row">
+          <dt>事業内容</dt>
+          <dd>ウェルビーイング関連メディア・コミュニティ・コンサルティング</dd>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Member -->
+  <section class="section member" id="member">
+    <div class="container">
+      <div class="section__label">Member</div>
+      <h2 class="section__title">メンバー</h2>
+      <div class="member__grid">
+        <div class="member__card">
+          <div class="member__avatar">
+            <div class="member__avatar-placeholder">CEO</div>
+          </div>
+          <h3 class="member__name">代表取締役 CEO</h3>
+          <p class="member__role">Founder</p>
+          <p class="member__bio">ウェルビーイングな社会の実現に向け、境界を越え続ける。</p>
+        </div>
+        <div class="member__card">
+          <div class="member__avatar">
+            <div class="member__avatar-placeholder">COO</div>
+          </div>
+          <h3 class="member__name">取締役 COO</h3>
+          <p class="member__role">Co-Founder</p>
+          <p class="member__bio">多様な価値観が交わるエコトーンを、事業として体現する。</p>
+        </div>
+        <div class="member__card">
+          <div class="member__avatar">
+            <div class="member__avatar-placeholder">CTO</div>
+          </div>
+          <h3 class="member__name">取締役 CTO</h3>
+          <p class="member__role">Technology Lead</p>
+          <p class="member__bio">テクノロジーの力でウェルビーイングを民主化する。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__logo">ECOTONE</span>
+          <p>ウェルビーイングな未来を、共に。</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#about">About</a>
+          <a href="#business">Business</a>
+          <a href="#news">News</a>
+          <a href="#company">Company</a>
+          <a href="#member">Member</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 ECOTONE Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
